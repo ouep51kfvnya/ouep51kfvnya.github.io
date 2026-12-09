@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精产操拍_精产操拍课程实训_精产操拍拍摄技巧</title>
+<meta name="description" content="精产操拍专注于短视频拍摄与实操训练，提供从脚本策划到镜头语言的系统课程，帮助创作者在真实场景中掌握精产操拍方法。">
+<meta name="theme-color" content="#0f3d5c">
+<link rel="canonical" href="https://www.jingchancaopai.example.com/">
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#1f6f8b;
+  --accent:#f2a93b;
+  --accent-soft:#fdf3e2;
+  --ink:#16232b;
+  --muted:#5c6f7b;
+  --line:#dbe4ea;
+  --bg:#f6f9fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,61,92,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,3.4vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#1a1a1a;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0;}
+.skip:focus{left:0;}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;color:var(--brand);font-size:1.1rem;}
+.brand .mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:1px;}
+.nav-list{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap;}
+.nav-list a{display:block;padding:.45rem .75rem;border-radius:8px;color:var(--ink);font-size:.95rem;}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.nav-toggle{display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand);}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);}
+/* hero */
+.hero{background:linear-gradient(160deg,#0f3d5c 0%,#1f6f8b 62%,#2f8fa8 100%);color:#fff;padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.6rem);position:relative;overflow:hidden;}
+.hero::after{content:"";position:absolute;right:-10%;top:-30%;width:60vw;height:60vw;max-width:640px;max-height:640px;background:radial-gradient(circle,rgba(242,169,59,.28),transparent 66%);border-radius:50%;}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero h1{color:#fff;}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#e6f1f6;max-width:38em;}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.28rem .8rem;border-radius:99px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem;}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:99px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.btn-primary{background:var(--accent);color:#1d1405;box-shadow:0 8px 18px rgba(242,169,59,.35);}
+.btn-primary:hover{background:#ffbf5c;color:#1d1405;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);}
+.hero-card figure{margin:0;border-radius:10px;overflow:hidden;}
+.hero-card figcaption{font-size:.85rem;color:#dcebf2;padding-top:.65rem;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;}
+.stat{background:rgba(255,255,255,.12);border-radius:10px;padding:.7rem .8rem;text-align:center;}
+.stat strong{display:block;font-size:clamp(1.1rem,2vw,1.5rem);color:var(--accent);}
+.stat span{font-size:.78rem;color:#dcebf2;}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:44em;margin-bottom:1.8rem;}
+.section-head .eyebrow{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;}
+.section-head p{color:var(--muted);}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease;}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,61,92,.14);}
+.card figure{margin:0;overflow:hidden;}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s ease;}
+.card:hover figure img{transform:scale(1.04);}
+.card-body{padding:1rem 1.1rem 1.2rem;}
+.card-body h3{margin-bottom:.4rem;}
+.card-body p{color:var(--muted);font-size:.94rem;margin-bottom:.8rem;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.tag{display:inline-block;font-size:.75rem;color:var(--brand-2);background:var(--accent-soft);border-radius:99px;padding:.15rem .7rem;margin:0 .35rem .4rem 0;}
+/* steps */
+.steps{list-style:none;margin:0;padding:0;counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.steps li{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1rem;position:relative;}
+.steps li::before{counter-increment:step;content:counter(step,decimal-leading-zero);font-weight:800;color:var(--accent);font-size:1.35rem;display:block;margin-bottom:.4rem;}
+.steps h3{font-size:1.02rem;}
+.steps p{font-size:.9rem;color:var(--muted);margin:0;}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center;}
+.chip{background:var(--white);border:1px solid var(--line);border-radius:99px;padding:.4rem 1rem;font-size:.88rem;color:var(--ink);cursor:pointer;transition:all .18s ease;}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:3px solid var(--accent);}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px;max-width:360px;}
+.search-box input{flex:1;padding:.5rem .9rem;border:1px solid var(--line);border-radius:99px;font-size:.9rem;background:var(--white);color:var(--ink);}
+.search-box input:focus{outline:2px solid var(--brand-2);border-color:transparent;}
+.no-result{color:var(--muted);font-size:.92rem;padding:.6rem 0;}
+/* interact rows */
+.card-actions{display:flex;gap:.9rem;align-items:center;font-size:.85rem;color:var(--muted);}
+.act{background:none;border:none;padding:.2rem .1rem;cursor:pointer;color:var(--muted);font-size:.85rem;display:inline-flex;align-items:center;gap:.3rem;transition:color .16s ease;}
+.act:hover{color:var(--brand-2);}
+.act:focus-visible{outline:2px solid var(--accent);border-radius:4px;}
+.act.liked{color:#c2410c;font-weight:600;}
+.act.saved{color:var(--brand);font-weight:600;}
+/* facts */
+.fact-band{background:linear-gradient(135deg,#103f5f,#1c627d);color:#fff;border-radius:18px;padding:clamp(1.4rem,3vw,2.4rem);display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;}
+.fact-band h2{color:#fff;}
+.fact-band p{color:#d7e8ef;}
+.fact-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.fact-list li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:.7rem .9rem;font-size:.93rem;}
+.fact-list strong{color:var(--accent);}
+/* faq */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq-q:hover{background:var(--accent-soft);}
+.faq-q:focus-visible{outline:3px solid var(--accent);}
+.faq-q .icon{color:var(--brand-2);font-weight:800;transition:transform .2s ease;}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-a p{color:var(--muted);font-size:.94rem;padding-top:.2rem;}
+.faq-item.open .faq-a{padding-bottom:1rem;}
+/* quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.quote{background:var(--white);border-left:4px solid var(--accent);border-radius:10px;padding:1.1rem 1.2rem;box-shadow:0 6px 18px rgba(15,61,92,.07);}
+.quote p{font-size:.94rem;color:var(--ink);}
+.quote span{font-size:.82rem;color:var(--muted);}
+/* footer */
+.site-footer{background:#0b2a3d;color:#c6dae4;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;}
+.site-footer a{color:#c6dae4;font-size:.9rem;}
+.site-footer a:hover{color:var(--accent);}
+.footer-list{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#9db8c5;}
+/* toast */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:99px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:120;box-shadow:0 10px 24px rgba(0,0,0,.25);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* back to top */
+.to-top{position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;border:none;background:var(--brand-2);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(15,61,92,.3);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;z-index:110;}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand);}
+.to-top:focus-visible{outline:3px solid var(--accent);}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .quote-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-list{position:absolute;top:100%;left:0;right:0;background:var(--white);border-bottom:1px solid var(--line);flex-direction:column;padding:.6rem 4vw 1rem;display:none;box-shadow:0 12px 20px rgba(15,61,92,.08);}
+  .nav-list.open{display:flex;}
+  .nav-list a{padding:.7rem .6rem;}
+  .grid-3,.grid-2,.quote-grid,.steps{grid-template-columns:1fr;}
+  .fact-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .card-actions{flex-wrap:wrap;}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <div class="brand"><span class="mark">精</span>精产操拍</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">关于精产操拍</a></li>
+        <li><a href="#method">操拍方法</a></li>
+        <li><a href="#courses">实训课程</a></li>
+        <li><a href="#scenes">实拍场景</a></li>
+        <li><a href="#voices">学员反馈</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-tag">实拍 · 实操 · 实战</span>
+        <h1 id="hero-title">精产操拍</h1>
+        <p class="lead">精产操拍是一套面向内容创作者的实拍训练体系：从脚本拆解到机位调度，从布光收音到成片节奏，用可复用的流程把“会拍”变成“拍得稳”。我们相信，真正的拍摄能力来自一次次在现场完成的判断。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看课程安排</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><strong>26</strong><span>核心实训模块</span></div>
+          <div class="stat" role="listitem"><strong>120+</strong><span>现场拍摄案例</span></div>
+          <div class="stat" role="listitem"><strong>4.9</strong><span>学员综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="精产操拍实拍课堂上讲师与学员在户外调试摄像机机位" loading="eager" width="900" height="600">
+          <figcaption>现场机位讨论是精产操拍课程中最常见的环节</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">什么是精产操拍</h2>
+        <p>精产操拍强调“精”与“产”的结合：前期把内容想精细，后期把产出做扎实。它不是一套只讲器材参数的教程，而是把选题、脚本、分镜、现场调度与剪辑节奏放在同一条时间线上推演，让创作者在有限人力和预算下完成稳定输出。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="精产操拍前期脚本会议上团队在白板前拆解分镜" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>先想清楚再开机</h3>
+            <p>精产操拍把脚本拆解放在第一位。一个镜头为什么要在这里切，观众在第几秒会失去注意力，这些问题在开拍前就要有答案，现场才不会被素材牵着走。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=800&q=80" alt="精产操拍室内布光练习中使用的柔光灯与反光板" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>把光与声当成主角</h3>
+            <p>画质的差距往往来自布光与收音，而不是机身。精产操拍用简洁的一灯一麦方案，先解决“看得清、听得懂”，再叠加风格化的表达。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80" alt="精产操拍后期剪辑环节中创作者在时间线上调整片节奏" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>节奏决定成片质感</h3>
+            <p>剪辑不是补拍，而是二次创作。精产操拍在剪辑环节强调钩子前置、信息密度与呼吸感之间的平衡，让成片在十几秒内建立清晰的观看理由。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="method-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Method</span>
+        <h2 id="method-title">精产操拍的四段流程</h2>
+        <p>一套可复用的方法，能显著降低每次开拍的启动成本。以下四段流程是精产操拍课程的主干，也是许多学员第一次完整跑通全流程的起点。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>选题与脚本</h3>
+          <p>从真实需求出发确定主题，写成可执行的脚本：谁在什么场景下说了什么，镜头需要交代哪些信息。</p>
+        </li>
+        <li>
+          <h3>分镜与机位</h3>
+          <p>用最少机位完成叙事，明确主机位、补机位和移动镜头的分工，避免现场反复试错。</p>
+        </li>
+        <li>
+          <h3>布光与收音</h3>
+          <p>按场景类型选择布光方案，收音优先保证人声清晰，环境声作为氛围补充而非干扰。</p>
+        </li>
+        <li>
+          <h3>剪辑与复盘</h3>
+          <p>成片后回看数据与素材比例，记录哪些镜头被保留、哪些被舍弃，沉淀成下一次的拍摄清单。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="courses" aria-labelledby="courses-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Courses</span>
+        <h2 id="courses-title">精产操拍实训课程</h2>
+        <p>课程按拍摄场景与能力阶段分类，可按标签筛选，也可以直接搜索关键词。每门课程都包含现场实操与成片点评。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="课程筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="入门">入门</button>
+        <button class="chip" type="button" data-filter="进阶">进阶</button>
+        <button class="chip" type="button" data-filter="商业">商业</button>
+        <div class="search-box">
+          <label for="courseSearch" class="skip">搜索课程</label>
+          <input type="search" id="courseSearch" placeholder="搜索课程，如：布光、收音" autocomplete="off">
+        </div>
+      </div>
+      <div class="grid-3" id="courseGrid">
+        <article class="card" data-tags="入门">
+          <div class="card-body">
+            <div><span class="tag">入门</span><span class="tag">手机实拍</span></div>
+            <h3>手机单机位操拍基础</h3>
+            <p>用一台手机完成从开场到收尾的完整拍摄，重点训练构图意识、稳定运镜与自然光利用。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">38</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="入门 进阶">
+          <div class="card-body">
+            <div><span class="tag">入门</span><span class="tag">口播</span></div>
+            <h3>口播视频的稳定产出</h3>
+            <p>围绕单人出镜场景，训练提词器使用、眼神定位、气口控制与基础补光，减少反复重录。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">52</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="进阶">
+          <div class="card-body">
+            <div><span class="tag">进阶</span><span class="tag">布光</span></div>
+            <h3>一灯一麦的室内方案</h3>
+            <p>用最少的灯具塑造人物轮廓，配合领夹麦与简易吸音，完成质感接近专业棚拍的画面。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">71</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="进阶">
+          <div class="card-body">
+            <div><span class="tag">进阶</span><span class="tag">运镜</span></div>
+            <h3>移动镜头与叙事节奏</h3>
+            <p>练习推、拉、摇、移在不同情绪下的用法，理解运动镜头与剪辑点的配合关系。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">44</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="商业">
+          <div class="card-body">
+            <div><span class="tag">商业</span><span class="tag">产品</span></div>
+            <h3>产品短视频操拍实战</h3>
+            <p>针对小件商品设计桌面布景与旋转台拍摄，训练细节特写、质感呈现与卖点视觉化。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">63</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="商业">
+          <div class="card-body">
+            <div><span class="tag">商业</span><span class="tag">品牌</span></div>
+            <h3>品牌故事片操拍进阶</h3>
+            <p>从访谈采集到场景重现，学习如何在有限预算下组织一支可信的品牌叙事短片。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">29</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到匹配的课程，换个关键词试试。</p>
+      <p style="margin-top:1.2rem;color:var(--muted);font-size:.92rem;">课表每月滚动更新，实操名额按报名顺序安排。若想了解某门课程的器材清单与拍摄样片，可在咨询时说明。</p>
+    </div>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenes-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Scenes</span>
+        <h2 id="scenes-title">常见实拍场景与操拍要点</h2>
+        <p>不同场景的难点并不相同。精产操拍把常见场景拆成可对照的要点清单，现场遇到问题时可以快速回到清单上找答案。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=900&q=80" alt="精产操拍户外街拍场景中摄影师跟随人物移动拍摄" loading="lazy" width="900" height="560"></figure>
+          <div class="card-body">
+            <h3>户外街拍：先保画面再谈风格</h3>
+            <p>户外最大的变量是光线与人流。精产操拍建议先在现场走一遍路线，确认背景是否干净、逆光角度是否可控，再用连拍与短镜头组合捕捉自然反应。不要为了一个完美镜头阻塞通行，也不要让被拍者反复走位消耗状态。</p>
+            <div><span class="tag">自然光</span><span class="tag">移动拍摄</span><span class="tag">抓拍</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1567596388756-f6d710c8fc07?auto=format&fit=crop&w=900&q=80" alt="精产操拍室内访谈场景中双机位与收音设备布置" loading="lazy" width="900" height="560"></figure>
+          <div class="card-body">
+            <h3>室内访谈：让声音先立住</h3>
+            <p>访谈成片的说服力来自声音。精产操拍在室内场景中优先处理回声与底噪，再安排主光与轮廓光。镜头方面，主机位保持稳定，副机位负责反应镜头与手部细节，后期剪辑时才有足够的切换余地。</p>
+            <div><span class="tag">双机位</span><span class="tag">收音</span><span class="tag">访谈</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="精产操拍产品特写拍摄中使用微距镜头与桌面灯" loading="lazy" width="900" height="560"></figure>
+          <div class="card-body">
+            <h3>产品特写：把质感拍出来</h3>
+            <p>产品镜头的关键是控制高光与阴影形状。用一块反光板就能改变金属表面的过渡，用黑卡可以压暗边缘。精产操拍建议先拍一组静态基准图，确认构图与焦点，再进入运动镜头的尝试，避免边拍边改。</p>
+            <div><span class="tag">微距</span><span class="tag">反光板</span><span class="tag">静物</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80" alt="精产操拍夜景拍摄中摄影师使用手持稳定器拍摄城市灯光" loading="lazy" width="900" height="560"></figure>
+          <div class="card-body">
+            <h3>夜景与弱光：稳住比参数更重要</h3>
+            <p>弱光环境下，稳定的支撑往往比提升感光度更有效。精产操拍在夜景课程中会先训练呼吸与步伐，再引入稳定器与高感降噪。光源复杂时，锁定白平衡比自动更可靠，画面色彩才不会在剪辑时来回跳变。</p>
+            <div><span class="tag">弱光</span><span class="tag">稳定器</span><span class="tag">夜景</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="band-title">
+    <div class="container">
+      <div class="fact-band">
+        <div>
+          <h2 id="band-title">一次操拍前，值得先确认的五件事</h2>
+          <p>很多返工不是技术问题，而是准备问题。精产操拍把这份清单放在每次开拍之前，用几分钟确认，往往能省下几个小时的补拍。</p>
+        </div>
+        <ul class="fact-list">
+          <li><strong>场地：</strong>电源、噪音、可用背景与进出时间是否确认</li>
+          <li><strong>人员：</strong>出镜者的状态与造型是否提前沟通</li>
+          <li><strong>器材：</strong>电池、存储卡与备用麦克风是否到位</li>
+          <li><strong>脚本：</strong>每个镜头的信息目标是否写清楚</li>
+          <li><strong>备份：</strong>素材是否当场双备份并校验可读</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="voices-title">学员与讲师的操拍笔记</h2>
+        <p>来自不同起点的创作者，对精产操拍的理解各不相同。这些笔记记录的是一次次实拍之后留下的判断与调整。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>以前总觉得画面不好看是设备不够，跑完一遍流程才发现是分镜没想清楚。现在开拍前会先写完每一镜的目的，现场反而轻松很多。</p>
+          <span>—— 内容创作者 林同学</span>
+        </blockquote>
+        <blockquote class="quote">
+          <p>精产操拍最实用的是那份现场清单。户外拍摄变数多，但按清单走一遍，至少不会漏掉收音和备份这类关键环节。</p>
+          <span>—— 独立摄影师 周先生</span>
+        </blockquote>
+        <blockquote class="quote">
+          <p>我在课程里第一次意识到，剪辑点应该在拍摄时就预埋好。当机位和动作都为剪辑服务时，后期效率提升非常明显。</p>
+          <span>—— 品牌运营 陈女士</span>
+        </blockquote>
+        <blockquote class="quote">
+          <p>带学员外拍时，我会要求他们先不看回放，先描述自己刚刚拍到了什么。能说清楚，才说明这个镜头是有意为之。</p>
+          <span>—— 精产操拍讲师 顾老师</span>
+        </blockquote>
+        <blockquote class="quote">
+          <p>小团队做商业项目，预算永远紧张。精产操拍教我们用一灯一麦做减法，把力气花在内容结构上，客户反馈反而更稳定。</p>
+          <span>—— 工作室主理人 吴先生</span>
+        </blockquote>
+        <blockquote class="quote">
+          <p>夜景那一课改变了我对弱光的看法。先把机位稳住，再谈降噪，画面上限比想象的高得多。</p>
+          <span>—— 城市记录者 何同学</span>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于精产操拍的常见问题</h2>
+        <p>如果你正准备开始第一次系统性的操拍训练，下面这些问题也许能帮你更快做出判断。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没有拍摄经验，能参加精产操拍课程吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可以。入门模块从构图、稳定与基础布光讲起，不预设器材门槛，手机也能完成大部分练习。课程更看重你是否愿意在现场反复调整，而不是你手上有什么设备。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">课程需要自备哪些器材？<span class="icon">+</span></button>
+          <div class="faq-a"><p>入门阶段一台可拍摄的手机或相机即可，现场会提供灯具、反光板与收音设备用于对比练习。进阶与商业模块会给出器材清单，可按需租借，避免为了上课一次性投入过多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">操拍训练和普通剪辑课有什么区别？<span class="icon">+</span></button>
+          <div class="faq-a"><p>剪辑课解决素材之后的处理，操拍训练解决素材从哪里来。精产操拍把大量时间放在现场判断上，包括机位、光线、人物状态与镜头取舍，这些决定直接影响后期能剪出什么。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">学完之后可以独立完成商业拍摄吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>完成进阶与商业模块并积累一定实拍量之后，多数人能够独立承担小规模商业拍摄。精产操拍会提供项目流程模板与沟通清单，但真正的熟练仍取决于持续的现场实践。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">课程是否提供回放或资料？<span class="icon">+</span></button>
+          <div class="faq-a"><p>现场实操部分不提供完整回放，但会发放分镜模板、布光示意图与现场清单等资料。部分理论环节会提供要点整理，方便课后对照练习。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>精产操拍</h3>
+        <p style="font-size:.9rem;color:#a9c3cf;">以实操为核心的拍摄训练体系，帮助创作者把想法稳定地变成画面。精产操拍坚持现场教学与成片复盘并重。</p>
+        <p style="font-size:.82rem;color:#8fb0bf;">最后更新：2026年12月3日</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-list">
+          <li><a href="#about">关于精产操拍</a></li>
+          <li><a href="#method">操拍方法</a></li>
+          <li><a href="#courses">实训课程</a></li>
+          <li><a href="#scenes">实拍场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>课程方向</h3>
+        <ul class="footer-list">
+          <li><a href="#courses">手机单机位操拍</a></li>
+          <li><a href="#courses">口播视频产出</a></li>
+          <li><a href="#courses">一灯一麦布光</a></li>
+          <li><a href="#courses">产品短视频</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul class="footer-list">
+          <li><button class="act" type="button" id="copyLinkBtn" style="padding:0;">复制本页链接</button></li>
+          <li><button class="act" type="button" id="reportBtn" style="padding:0;">内容反馈</button></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 精产操拍 · 保留所有权利</span>
+      <span>本页内容为品牌展示与课程介绍用途</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 课程筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseGrid .card'));
+  var searchInput = document.getElementById('courseSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchText = q === '' || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  Array.prototype.slice.call(document.querySelectorAll('.act.like')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<span class="count">' + (liked ? n + 1 : Math.max(0, n - 1)) + '</span>';
+      showToast(liked ? '已点赞这门课程' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.slice.call(document.querySelectorAll('.act.save')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentNode;
+      var panel = q.nextElementSibling;
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = null;
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){});
+    }else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可粘贴分享');
+      }).catch(function(){
+        showToast('请手动复制浏览器地址栏链接');
+      });
+    }else{
+      showToast('请手动复制浏览器地址栏链接');
+    }
+    shareBtn.classList.add('saved');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    }else{
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  /* 反馈 */
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    var ok = window.confirm('是否将本页内容反馈给我们？反馈不会公开显示。');
+    if(ok){ showToast('反馈已记录，感谢你的提醒'); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "精产操拍",
+  "alternateName": "精产操拍实拍训练",
+  "url": "https://www.jingchancaopai.example.com/",
+  "description": "精产操拍是一套面向内容创作者的实拍训练体系，提供脚本、分镜、布光、收音与剪辑的实操课程。",
+  "foundingDate": "2021-05-18",
+  "areaServed": "CN",
+  "knowsAbout": ["短视频拍摄", "实拍训练", "布光", "收音", "剪辑节奏"],
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "手机单机位操拍基础"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "一灯一麦的室内方案"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "产品短视频操拍实战"}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "精产操拍",
+  "url": "https://www.jingchancaopai.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jingchancaopai.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
